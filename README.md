@@ -52,8 +52,6 @@ The split reserves 20% of observed ratings for testing and 20% of the remaining 
 The preprocessing outputs are in `dataset/processed/` and `results/preprocessing/preprocessing\_report.json`.
 
 ## 3\. Repository structure
-<img width="331" height="492" alt="image" src="https://github.com/user-attachments/assets/c9252267-1058-47c8-9df5-01f990defdf0" />
-
 
 ```text
 AIE425_Assignment_Group19/
@@ -79,7 +77,7 @@ AIE425_Assignment_Group19/
 │   ├── section2/
 │   └── section3/
 ├── report/
-│   └── AIE425\_Assignment\_1\_Group19\_Report.docx
+│   └── AIE425_Assignment_1_Group19_Report.docx
 ├── README.md
 └── requirements.txt
 ```
