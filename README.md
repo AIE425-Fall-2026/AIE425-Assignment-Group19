@@ -58,7 +58,7 @@ AIE425\_Assignment\_Group19/
 ├── dataset/
 │   ├── ratings.dat, movies.dat, users.dat, README
 │   └── processed/
-├── section1\_statistical\_analysis/
+├── section1_statistical_analysis/
 │   ├── descriptive\_analysis.py
 │   └── similarity\_reliability.py
 ├── section2\_neighborhood\_cf/
