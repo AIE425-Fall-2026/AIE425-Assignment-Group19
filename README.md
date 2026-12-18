@@ -56,20 +56,20 @@ The preprocessing outputs are in `dataset/processed/` and `results/preprocessing
 
 
 ```text
-AIE425\_Assignment\_Group19/
+AIE425_Assignment_Group19/
 ├── dataset/
 │   ├── ratings.dat, movies.dat, users.dat, README
 │   └── processed/
 ├── section1_statistical_analysis/
-│   ├── descriptive\_analysis.py
-│   └── similarity\_reliability.py
-├── section2\_neighborhood\_cf/
-│   ├── user\_based/
-│   ├── significance\_weighting/
-│   └── item\_based/
-├── section3\_clustering\_cf/
+│   ├── descriptive_analysis.py
+│   └── similarity_reliability.py
+├── section2_neighborhood_cf/
+│   ├── user_based/
+│   ├── significance_weighting/
+│   └── item_based/
+├── section3_clustering_cf/
 │   ├── kmeans/
-│   ├── neighbor\_preservation/
+│   ├── neighbor_preservation/
 │   └── complexity/
 ├── utils/
 │   └── preprocessing.py
