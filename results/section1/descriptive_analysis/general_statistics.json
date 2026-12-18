@@ -1,0 +1,14 @@
+{
+    "Number of Ratings": 1000209,
+    "Number of Users": 6040,
+    "Number of Movies": 3706,
+    "Possible User-Movie Pairs": 22384240,
+    "Density": 0.044683625622312845,
+    "Sparsity": 0.9553163743776871,
+    "Mean Rating": 3.581564453029317,
+    "Median Rating": 4.0,
+    "Standard Deviation": 1.1171018453732575,
+    "Minimum Rating": 1.0,
+    "Maximum Rating": 5.0,
+    "Rating Skewness": -0.5536098874940059
+}

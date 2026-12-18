@@ -1,0 +1,11 @@
+Beta,PopularityGroup,TargetItems,MeanReplacementPercent,MeanCommonRaters,MeanSelectedNeighbors
+0,Infrequent,10,0,2,7.3
+0,Popular,10,0,2.2800000000000002,10
+5,Infrequent,10,0,2,7.3
+5,Popular,10,94,59.67999999999999,10
+10,Infrequent,10,0,2,7.3
+10,Popular,10,100,138.57999999999998,10
+20,Infrequent,10,0,2,7.3
+20,Popular,10,100,259.9,10
+40,Infrequent,10,0,2,7.3
+40,Popular,10,100,379,10

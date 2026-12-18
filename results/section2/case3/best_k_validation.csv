@@ -1,0 +1,4 @@
+Method,TotalTestRatings,SuccessfulPredictions,MissingPredictions,MAE,RMSE,CoveragePercent,K,Split,Beta
+MeanCenteredCosine,954,954,0,0.7720637881665589,0.9884872936631713,100.0,20,Validation,40
+Pearson,954,954,0,0.7830717531322788,0.9980805490849031,100.0,20,Validation,40
+RawCosine,954,954,0,0.8175077924466672,1.037375536358773,100.0,20,Validation,20

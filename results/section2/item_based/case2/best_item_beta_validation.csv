@@ -1,0 +1,2 @@
+SelectedBeta,BestPositiveBeta,K,ValidationMAE,ValidationRMSE,Criterion
+40,40,10,0.7855947034945172,1.0061719020639839,Minimum validation MAE;RMSE then smaller beta break ties

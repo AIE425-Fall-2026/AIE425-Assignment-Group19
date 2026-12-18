@@ -1,0 +1,2 @@
+SelectedK,SelectionCriterion,SilhouetteScore,WCSS,MinClusterSize,MaxClusterSize
+5,Highest silhouette with adequate cluster sizes,0.2513131101112211,6819.4374183933205,660,1583

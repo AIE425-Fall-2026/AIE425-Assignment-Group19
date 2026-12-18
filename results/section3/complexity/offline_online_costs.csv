@@ -1,0 +1,7 @@
+Strategy,Stage,Operations,Complexity,Explanation
+Global,Offline preprocessing,Compute all user-user similarities and build global Top-K lists,O(m^2 * r),Compare every user pair; r represents the average common-rating work.
+StrictCluster,Offline preprocessing,"Cluster users, then compute similarities within each cluster",O(KMeans cost + sum(n_c^2 * r)),Similarity work is reduced to pairs inside the same cluster.
+BoundaryRelaxed,Offline preprocessing,Compute within-cluster similarities and search outside clusters for external neighbors,O(m^2 * r) for exact full external search,An exact external search examines cross-cluster candidates; cached global similarities avoid recomputing them.
+Global,Online prediction,Retrieve global neighbors and predict a rating,O(m) search without a precomputed list; O(TOP_K) prediction,A precomputed global Top-K list makes neighbor retrieval faster.
+StrictCluster,Online prediction,Search within the user's cluster and predict a rating,O(n_c) search without a precomputed list; O(TOP_K) prediction,The search is restricted to the target user's cluster.
+BoundaryRelaxed,Online prediction,Retrieve in-cluster neighbors plus up to two external neighbors,O(m) exact external search; approximately O(TOP_K) with cached rankings,The cost depends on whether external similarities are recomputed or reused from a global cache.

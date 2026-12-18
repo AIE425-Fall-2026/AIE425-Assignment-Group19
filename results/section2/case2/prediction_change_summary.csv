@@ -1,0 +1,4 @@
+Method,Beta,TotalComparedPredictions,ImprovedPredictions,WorsenedPredictions,UnchangedPredictions,ImprovedPercent,WorsenedPercent
+MeanCenteredCosine,40,1244,694,541,9,55.78778135048231,43.48874598070739
+Pearson,40,1244,670,561,13,53.85852090032154,45.09646302250804
+RawCosine,20,1244,638,593,13,51.28617363344051,47.66881028938907

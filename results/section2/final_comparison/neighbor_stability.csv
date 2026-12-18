@@ -1,0 +1,23 @@
+Method,Beta,MeanReplacementPercent,Model,Population,PopularityGroup,TargetItems,MeanCommonRaters,MeanSelectedNeighbors
+MeanCenteredCosine,5,99.33333333333333,UserCF,30 target users,,,,
+MeanCenteredCosine,10,100.0,UserCF,30 target users,,,,
+MeanCenteredCosine,20,100.0,UserCF,30 target users,,,,
+MeanCenteredCosine,40,100.0,UserCF,30 target users,,,,
+Pearson,5,95.0,UserCF,30 target users,,,,
+Pearson,10,100.0,UserCF,30 target users,,,,
+Pearson,20,100.0,UserCF,30 target users,,,,
+Pearson,40,100.0,UserCF,30 target users,,,,
+RawCosine,5,92.66666666666667,UserCF,30 target users,,,,
+RawCosine,10,100.0,UserCF,30 target users,,,,
+RawCosine,20,100.0,UserCF,30 target users,,,,
+RawCosine,40,100.0,UserCF,30 target users,,,,
+AdjustedCosine,0,0.0,ItemCF,20 selected target items,Infrequent,10.0,2.0,7.3
+AdjustedCosine,0,0.0,ItemCF,20 selected target items,Popular,10.0,2.2800000000000002,10.0
+AdjustedCosine,5,0.0,ItemCF,20 selected target items,Infrequent,10.0,2.0,7.3
+AdjustedCosine,5,94.0,ItemCF,20 selected target items,Popular,10.0,59.67999999999999,10.0
+AdjustedCosine,10,0.0,ItemCF,20 selected target items,Infrequent,10.0,2.0,7.3
+AdjustedCosine,10,100.0,ItemCF,20 selected target items,Popular,10.0,138.57999999999998,10.0
+AdjustedCosine,20,0.0,ItemCF,20 selected target items,Infrequent,10.0,2.0,7.3
+AdjustedCosine,20,100.0,ItemCF,20 selected target items,Popular,10.0,259.9,10.0
+AdjustedCosine,40,0.0,ItemCF,20 selected target items,Infrequent,10.0,2.0,7.3
+AdjustedCosine,40,100.0,ItemCF,20 selected target items,Popular,10.0,379.0,10.0

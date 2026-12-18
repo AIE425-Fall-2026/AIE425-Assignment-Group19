@@ -1,0 +1,6 @@
+TargetUserID,MethodA,MethodB,NeighborsA,NeighborsB,CommonNeighbors,ReplacementPercent,RankingChanged
+287,MeanCenteredCosine,Pearson,10,10,0,100.0,True
+343,RawCosine,MeanCenteredCosine,10,10,0,100.0,True
+546,MeanCenteredCosine,Pearson,10,10,0,100.0,True
+614,MeanCenteredCosine,Pearson,10,10,0,100.0,True
+692,MeanCenteredCosine,Pearson,10,10,0,100.0,True

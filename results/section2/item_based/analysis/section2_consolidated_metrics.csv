@@ -1,0 +1,7 @@
+Split,Model,Method,Beta,K,TotalRatings,SuccessfulPredictions,MissingPredictions,MAE,RMSE,CoveragePercent,Stage
+Test,ItemCF,AdjustedCosine,0,10,1244,1244,0,0.8307522085960187,1.056188690615117,100.0,Item baseline
+Validation,ItemCF,AdjustedCosine,0,10,954,954,0,0.8606868076964267,1.0868389721272576,100.0,Item baseline
+Test,ItemCF,AdjustedCosine,40,10,1244,1244,0,0.771925016390792,0.9884424015206882,100.0,Item selected
+Validation,ItemCF,AdjustedCosine,40,10,954,954,0,0.7855947034945172,1.0061719020639839,100.0,Item selected
+Test,UserCF,MeanCenteredCosine,40,20,1244,1244,0,0.7517120890816712,0.9633371195896708,100.0,User selected
+Validation,UserCF,MeanCenteredCosine,40,20,954,954,0,0.7720637881665587,0.9884872936631713,100.0,User selected

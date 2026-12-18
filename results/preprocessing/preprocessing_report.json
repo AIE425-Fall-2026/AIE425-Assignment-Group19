@@ -1,0 +1,42 @@
+{
+    "random_seed": 425,
+    "dataset_statistics": {
+        "dataset": "MovieLens 1M",
+        "users": 6040,
+        "items": 3706,
+        "observed_ratings": 1000209,
+        "minimum_rating": 1,
+        "maximum_rating": 5,
+        "possible_ratings": 22384240,
+        "density_percent": 4.468362562231285,
+        "sparsity_percent": 95.53163743776872,
+        "requirements": {
+            "minimum_users": true,
+            "minimum_items": true,
+            "minimum_ratings": true,
+            "valid_rating_scale": true,
+            "missing_entries": true
+        }
+    },
+    "cleaning": {
+        "original_records": 1000209,
+        "invalid_records_removed": 0,
+        "duplicate_records_removed": 0,
+        "cleaned_records": 1000209,
+        "conflict_resolution": "Keep the latest rating by timestamp. For timestamp ties, keep the last source record."
+    },
+    "splitting_method": "Seeded randomized constrained holdout. Preserve at least one training rating for every user and item.",
+    "split_sizes": {
+        "training": 640134,
+        "validation": 160033,
+        "test": 200042,
+        "full_training": 800167
+    },
+    "target_selection": {
+        "number_of_users": 30,
+        "minimum_training_ratings": 20,
+        "minimum_test_ratings": 10,
+        "activity_groups": "Three ranked groups of eligible users based on training rating counts.",
+        "users_per_group": 10
+    }
+}

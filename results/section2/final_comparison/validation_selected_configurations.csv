@@ -1,0 +1,5 @@
+Method,TotalRatings,SuccessfulPredictions,MissingPredictions,MAE,RMSE,CoveragePercent,Beta,Split,K,Model,Stage
+AdjustedCosine,954,954,0,0.7855947034945172,1.0061719020639839,100.0,40,Validation,10,ItemCF,Discount sweep
+MeanCenteredCosine,954,954,0,0.7720637881665587,0.9884872936631713,100.0,40,Validation,20,UserCF,Neighborhood sweep
+Pearson,954,954,0,0.7830717531322788,0.9980805490849031,100.0,40,Validation,20,UserCF,Neighborhood sweep
+RawCosine,954,954,0,0.8175077924466668,1.037375536358773,100.0,20,Validation,20,UserCF,Neighborhood sweep

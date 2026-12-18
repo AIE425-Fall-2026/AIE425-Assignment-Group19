@@ -1,0 +1,13 @@
+Method,Beta,ReplacementPercent
+MeanCenteredCosine,5,99.33333333333333
+MeanCenteredCosine,10,100.0
+MeanCenteredCosine,20,100.0
+MeanCenteredCosine,40,100.0
+Pearson,5,95.0
+Pearson,10,100.0
+Pearson,20,100.0
+Pearson,40,100.0
+RawCosine,5,92.66666666666667
+RawCosine,10,100.0
+RawCosine,20,100.0
+RawCosine,40,100.0
